@@ -16,7 +16,7 @@ header audio {width: 100px; height: 50px; transition: 0.3s;}
 
 header:hover {height: 130px;background:rgba(255,255,255,0.7); backdrop-filter:blur(10px);}
 
-header:hover audio {width: 300px;}
+header:hover audio {width: 301px;}
 .textbox {position: absolute; right: 600px; top: 250px; display: flex; flex-direction: row-reverse; animation: textAni 10s forwards;z-index: 3;}
 /* @keyframes textAni{
     0% {right: 750px;top: 400px; }
